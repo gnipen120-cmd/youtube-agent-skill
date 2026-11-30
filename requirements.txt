@@ -1,0 +1,8 @@
+google-genai
+edge-tts
+requests
+moviepy==1.0.3
+Pillow
+numpy
+google-api-python-client
+google-auth-oauthlib
